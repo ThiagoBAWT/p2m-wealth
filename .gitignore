@@ -1,0 +1,4 @@
+temporary screenshots/
+*.png
+*.jpg
+.DS_Store
